@@ -8,7 +8,7 @@ public class CruddemoApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(CruddemoApplication.class, args);
-		System.out.println("hello testing");
+		System.out.println("hello testing123");
 	}
 
 }
